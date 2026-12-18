@@ -1,4 +1,4 @@
-# M365 Server Error
+# Microsoft 365 Server Error 2605
 
 A lightweight Windows batch utility (`M365_Auth_Reset.bat`) to resolve **Microsoft 365 Server Error 2605** (and related WAM/ADAL authentication loops) without manually booting into Windows Safe Mode.
 
